@@ -1,0 +1,17 @@
+ffmpeg.exe
+KHPCPatchManager.exe
+MultiEncoder.exe
+resources/
+tools/adpcmencode3/
+tools/oggenc/
+tools/oggenc2.exe
+avcodec-55.dll
+avdevice-55.dll
+avfilter-4.dll
+avformat-55.dll
+avutil-52.dll
+MultiEncoder.dll
+postproc-52.dll
+swresample-0.dll
+swscale-2.dll
+MultiEncoder.runtimeconfig.json
